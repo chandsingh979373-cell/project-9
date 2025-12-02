@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Magazine</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+    }
+
+    /* Header */
+    .header {
+        background: #222;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    /* Navigation */
+    .nav {
+        background: #333;
+        overflow: hidden;
+    }
+    .nav a {
+        float: left;
+        display: block;
+        color: #fff;
+        padding: 14px 20px;
+        text-decoration: none;
+        font-size: 18px;
+    }
+    .nav a:hover {
+        background: #575757;
+    }
+
+    /* Layout */
+    .container {
+        display: flex;
+        padding: 20px;
+    }
+
+    /* Main Content */
+    .main {
+        flex: 70%;
+        padding: 20px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        flex: 30%;
+        background: #fff;
+        padding: 20px;
+        margin-left: 10px;
+        border-radius: 6px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+
+    .featured {
+        background: #fff;
+        padding: 20px;
+        border-radius: 6px;
+        margin-bottom: 20px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+
+    .featured img {
+        width: 100%;
+        border-radius: 6px;
+    }
+
+    h2 {
+        color: #333;
+    }
+
+    /* Subscription Box */
+    .subscribe-box {
+        background: #222;
+        color: #fff;
+        padding: 20px;
+        border-radius: 6px;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .subscribe-box input {
+        width: 80%;
+        padding: 10px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 4px;
+    }
+    .subscribe-box button {
+        margin-top: 10px;
+        padding: 10px 20px;
+        background: #ff9800;
+        border: none;
+        border-radius: 4px;
+        color: #fff;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    .subscribe-box button:hover {
+        background: #e68900;
+    }
+
+    /* Footer */
+    .footer {
+        background: #333;
+        color: #ccc;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="header">MY ONLINE MAGAZINE</div>
+
+<div class="nav">
+    <a href="#">Home</a>
+    <a href="#">World</a>
+    <a href="#">Technology</a>
+    <a href="#">Sports</a>
+    <a href="#">Lifestyle</a>
+    <a href="#">Contact</a>
+</div>
+
+<div class="container">
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <!-- Featured Article -->
+        <div class="featured">
+            <img src="https://via.placeholder.com/800x300" alt="Featured">
+            <h2>Featured Article: The Future of Technology</h2>
+            <p>Discover how AI, robotics, and smart systems are shaping the world of tomorrow...</p>
+        </div>
+
+        <!-- Articles Section -->
+        <div class="featured">
+            <h2>Latest News</h2>
+            <p><strong>World:</strong> Global leaders meet to discuss climate change...</p>
+            <p><strong>Tech:</strong> New smartphone model breaks sales records...</p>
+            <p><strong>Sports:</strong> Championship game ends in dramatic finish...</p>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Popular Articles</h2>
+        <ul>
+            <li>10 Best Travel Destinations</li>
+            <li>How to Start Your Own Business</li>
+            <li>Top 5 Healthy Lifestyle Tips</li>
+            <li>The Rise of Electric Cars</li>
+        </ul>
+
+        <!-- Subscription Box -->
+        <div class="subscribe-box">
+            <h3>Subscribe Now</h3>
+            <p>Get the latest articles directly to your inbox!</p>
+            <input type="email" placeholder="Enter your email">
+            <button>Subscribe</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    © 2025 My Online Magazine | All Rights Reserved
+</div>
+
+</body>
+</html>
